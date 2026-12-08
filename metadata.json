@@ -1,0 +1,6 @@
+{
+  "name": "מסלול הריר — ציור חשופית ביער הטחב",
+  "description": "אפליקציית ציור ומשחק שבה החשופית משאירה שובל ריר מנצנץ, אוכלת פטריות שונות למילוי ריר ומשלימה ציורי מסגרת לדירוג של 1 עד 5 כוכבים.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
